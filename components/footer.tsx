@@ -20,18 +20,18 @@ export function Footer() {
             <h4 className="font-semibold text-foreground mb-4">Resources</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <a href="#" className="hover:text-accent transition-colors">
+                <a href="/coming-soon" className="hover:text-accent transition-colors">
                   Blog
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-accent transition-colors">
+                <a href="/coming-soon" className="hover:text-accent transition-colors">
                   Case Studies
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-accent transition-colors">
-                  Newsletter
+                <a href="/coming-soon" className="hover:text-accent transition-colors">
+                  Newsletters
                 </a>
               </li>
             </ul>
